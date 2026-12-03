@@ -1564,4 +1564,604 @@ export const BLOG_POSTS_2026: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "electric-vs-manual-toothbrush",
+    title: "Electric vs manual toothbrush: which cleans better?",
+    seoTitle: "Electric vs Manual Toothbrush: Dentist Advice",
+    metaDescription:
+      "Compare electric and manual toothbrushes for plaque control, gum health and technique. Learn what matters most for daily cleaning in Vizag.",
+    keywords: ["electric vs manual toothbrush", "best toothbrush for gums", "dentist toothbrush advice Vizag"],
+    excerpt:
+      "Both can keep teeth clean when used well. The better choice is the one you will use correctly twice a day.",
+    date: "2026-11-01",
+    readingTime: "5 min read",
+    category: "Preventive Care",
+    cover: { src: "/images/blog/generated/electric-vs-manual-toothbrush.jpg", alt: "Electric and manual toothbrushes side by side on a clean bathroom counter" },
+    author: doctor,
+    authorRole: credentials,
+    intro:
+      "Patients often ask whether an electric toothbrush is worth buying. Research and clinical experience show that many powered brushes remove plaque efficiently, especially for people who struggle with technique—but a carefully used manual brush can still produce excellent results.",
+    sections: [
+      {
+        heading: "What the evidence tends to show",
+        paragraphs: [
+          "Oscillating-rotating and some sonic electric brushes can reduce plaque and gingivitis more than a typical manual routine for many users. The advantage often comes from built-in timers, smaller heads that reach back teeth and less dependence on perfect scrubbing technique.",
+          "A manual soft brush used with gentle circular or short strokes, covering every surface for two minutes, remains a solid option. Hard scrubbing with either type can injure gums and enamel near the neck of the tooth.",
+        ],
+      },
+      {
+        heading: "Choose for your mouth and habits",
+        paragraphs: [
+          "Electric brushes help children who rush, adults with limited dexterity, braces wearers and anyone who consistently under-brushes the inside surfaces. Replace heads every three months or sooner if bristles splay.",
+          "If cost is a concern, invest first in fluoride toothpaste, daily interdental cleaning and regular check-ups. An expensive brush cannot compensate for skipped flossing or sugary grazing between meals.",
+        ],
+      },
+      {
+        heading: "Technique still decides the outcome",
+        paragraphs: [
+          "Angle bristles toward the gumline, clean outer, inner and chewing surfaces, and do not forget the tongue. Interdental brushes or floss remove what neither toothbrush reaches between contacts.",
+          "At Krest Dental in Visakhapatnam, we match brush advice to your gum condition, restorations and dexterity rather than promoting one brand for every patient.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Electric brushes often help when technique or timing is inconsistent.",
+      "A soft manual brush used well can still keep gums healthy.",
+      "Gentle gumline cleaning beats hard horizontal scrubbing.",
+      "Interdental cleaning remains essential with either brush type.",
+    ],
+    relatedService: { label: "See preventive dentistry at Krest", href: "/our-services#general" },
+    faqs: [
+      {
+        question: "Should children use an electric toothbrush?",
+        answer:
+          "Many children do well with a small-headed electric brush and parental help. Supervise until they can clean thoroughly alone, and use only a smear or pea-sized amount of fluoride toothpaste for their age.",
+      },
+      {
+        question: "How often should I replace toothbrush heads?",
+        answer:
+          "About every three months, or earlier if bristles fray, after illness, or if your dentist recommends a softer head for recession-prone gums.",
+      },
+    ],
+  },
+  {
+    slug: "dry-mouth-causes-dental-care",
+    title: "Dry mouth: why it happens and how it affects your teeth",
+    seoTitle: "Dry Mouth Causes and Dental Care in Vizag",
+    metaDescription:
+      "Dry mouth raises cavity and comfort risks. Learn common causes, home strategies and when to see a dentist in Visakhapatnam for lasting relief.",
+    keywords: ["dry mouth treatment", "xerostomia dentist Vizag", "dry mouth cavities"],
+    excerpt:
+      "Saliva protects enamel and soft tissues. When the mouth stays dry, decay, burning and bad breath can appear more quickly.",
+    date: "2026-11-05",
+    readingTime: "5 min read",
+    category: "General Dentistry",
+    cover: { src: "/images/blog/generated/dry-mouth-dental-care.jpg", alt: "Indian patient discussing dry mouth symptoms with a dentist in a modern clinic" },
+    author: doctor,
+    authorRole: credentials,
+    intro:
+      "A temporarily dry mouth after speaking or exercise is common. Persistent dryness—difficulty swallowing dry foods, a sticky tongue, more cavities despite brushing—points to reduced saliva flow or quality and deserves attention.",
+    sections: [
+      {
+        heading: "Common reasons saliva drops",
+        paragraphs: [
+          "Medicines for blood pressure, allergies, anxiety and pain are frequent contributors. Mouth breathing, poorly controlled diabetes, autoimmune conditions such as Sjögren’s, radiation to the head and neck, and dehydration also reduce moisture.",
+          "Bring a medicine list to your dental visit. Identifying a reversible cause is more useful than repeatedly treating new cavities without addressing dryness.",
+        ],
+      },
+      {
+        heading: "Protecting teeth when the mouth is dry",
+        paragraphs: [
+          "Sip water through the day, limit acidic and sugary drinks, and avoid tobacco and alcohol-heavy rinses that worsen dryness. Sugar-free xylitol gum or lozenges may stimulate remaining saliva for some patients.",
+          "High-fluoride toothpaste, custom fluoride trays or varnish may be recommended when cavity risk is high. More frequent check-ups help catch early enamel breakdown before fillings grow large.",
+        ],
+      },
+      {
+        heading: "When to seek dental help",
+        paragraphs: [
+          "Book a review if dryness is constant, speech or taste has changed, dentures feel loose, or you notice rapid new decay. Soft-tissue soreness and burning also warrant examination to rule out other oral conditions.",
+          "Krest Dental in MVP Colony assesses dry mouth as part of preventive planning so comfort measures and cavity control work together.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Chronic dry mouth increases cavity and comfort problems.",
+      "Medicines and medical conditions are common causes.",
+      "Water, fluoride and shorter recall intervals help protect enamel.",
+      "Tell your dentist about new dryness rather than only treating spots.",
+    ],
+    relatedService: { label: "Book a comprehensive dental examination", href: "/contact" },
+    faqs: [
+      {
+        question: "Can dry mouth cause bad breath?",
+        answer:
+          "Yes. Reduced saliva allows odour-producing bacteria and food debris to linger. Treating dryness and improving cleaning usually helps more than stronger mouthwash alone.",
+      },
+      {
+        question: "Should I stop my medicine if it causes dry mouth?",
+        answer:
+          "Do not stop prescribed medicine without medical advice. Ask your physician whether alternatives exist, and ask your dentist how to protect teeth while you remain on the drug.",
+      },
+    ],
+  },
+  {
+    slug: "dental-sealants-kids-adults",
+    title: "Dental sealants: protecting deep grooves from cavities",
+    seoTitle: "Dental Sealants for Kids and Adults | Vizag",
+    metaDescription:
+      "Sealants shield chewing surfaces from decay. Learn who benefits, how the quick procedure works and why they matter for children and some adults.",
+    keywords: ["dental sealants Vizag", "sealants for kids Visakhapatnam", "prevent molar cavities"],
+    excerpt:
+      "A thin protective coating on molars can block plaque in grooves that brushes struggle to clean—especially in growing children.",
+    date: "2026-11-08",
+    readingTime: "5 min read",
+    category: "Pediatric",
+    cover: { src: "/images/blog/generated/dental-sealants-guide.jpg", alt: "Dentist applying a preventive dental sealant on a child's molar" },
+    author: doctor,
+    authorRole: credentials,
+    intro:
+      "Permanent molars erupt with deep pits and fissures that trap plaque. Even careful brushing may miss the base of a narrow groove. A dental sealant flows into those grooves, hardens and creates a smoother surface that is easier to keep clean.",
+    sections: [
+      {
+        heading: "Who benefits most",
+        paragraphs: [
+          "Children and teenagers receiving first and second permanent molars are classic candidates. Sealants are most useful on teeth that are fully erupted, free of advanced decay and still have deep anatomy.",
+          "Selected adults with deep, cavity-prone grooves and no existing restoration on that surface may also be considered. Sealants are not a substitute for treating active cavities that already need a filling.",
+        ],
+      },
+      {
+        heading: "What the appointment involves",
+        paragraphs: [
+          "The tooth is cleaned, isolated and conditioned so the sealant bonds. The material is painted into the grooves and cured with a light. No drilling is required for a preventive sealant on a healthy tooth, and the visit is usually short.",
+          "Sealants are checked at routine exams. If a portion chips or wears, it can often be repaired or replaced before plaque re-enters the groove.",
+        ],
+      },
+      {
+        heading: "Sealants and everyday prevention",
+        paragraphs: [
+          "Sealants protect chewing surfaces; they do not protect between teeth. Fluoride toothpaste, interdental cleaning where appropriate and sensible snack habits remain essential.",
+          "At Krest Dental, sealants are offered as part of a child’s or adult’s risk-based prevention plan after examining each molar individually.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Sealants cover deep molar grooves that brushes miss.",
+      "They work best on healthy, fully erupted teeth.",
+      "The procedure is quick and typically does not require drilling.",
+      "Between-tooth cleaning and fluoride still matter after sealing.",
+    ],
+    relatedService: { label: "Explore family preventive care", href: "/our-services#general" },
+    faqs: [
+      {
+        question: "How long do dental sealants last?",
+        answer:
+          "Many last several years. Longevity depends on bite force, grinding and chewing habits. Regular reviews catch wear early so protection can be restored.",
+      },
+      {
+        question: "Are sealants only for children?",
+        answer:
+          "Children benefit most often, but some adults with deep unrestored grooves and higher cavity risk may also be good candidates after examination.",
+      },
+    ],
+  },
+  {
+    slug: "single-tooth-implant-recovery-timeline",
+    title: "Single-tooth implant recovery: a realistic week-by-week timeline",
+    seoTitle: "Single-Tooth Implant Recovery Timeline | Vizag",
+    metaDescription:
+      "Know what healing after a single dental implant feels like week by week, from surgery day to the final crown in Visakhapatnam.",
+    keywords: ["dental implant recovery time", "single tooth implant Vizag", "implant healing timeline"],
+    excerpt:
+      "Most patients manage implant surgery with planned downtime. Bone integration takes longer than the soft-tissue comfort you feel in the first days.",
+    date: "2026-11-12",
+    readingTime: "6 min read",
+    category: "Implants",
+    cover: { src: "/images/blog/generated/single-tooth-implant-recovery.jpg", alt: "Dental implant model showing fixture abutment and crown stages of recovery" },
+    author: doctor,
+    authorRole: credentials,
+    intro:
+      "A single-tooth implant replaces one missing root with a titanium fixture, then an abutment and crown. Soft tissues often feel much better within days, while the bone needs weeks to months to integrate before the final tooth is fitted in many protocols.",
+    sections: [
+      {
+        heading: "The first 48 to 72 hours",
+        paragraphs: [
+          "Expect mild to moderate swelling, bruising and tenderness managed with prescribed medicines, cold packs as advised and rest. Soft foods, no smoking and avoiding disturbing the site protect early healing.",
+          "Small oozing can occur. Heavy bleeding, rapidly increasing swelling, fever or severe pain that worsens after the first days should be reported promptly to the clinic.",
+        ],
+      },
+      {
+        heading: "The weeks of integration",
+        paragraphs: [
+          "After the first week, many people return to desk work and light routines, though the implant is still integrating with bone. Keep cleaning gently around the area as instructed and attend review visits.",
+          "If a temporary tooth was placed, treat it carefully—it is for appearance and light function, not hard chewing. Your dentist confirms when the site is ready for the next restorative step.",
+        ],
+      },
+      {
+        heading: "Final crown and long-term care",
+        paragraphs: [
+          "Once stability is confirmed, an abutment and custom crown restore chewing and appearance. Cleaning around the implant crown and attending maintenance visits are as important as the surgery itself.",
+          "Timelines vary with bone quality, grafting, smoking and overall health. At Krest Dental in Vizag, your written plan explains expected stages rather than a single universal calendar.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Soft-tissue comfort returns faster than full bone integration.",
+      "The first three days need rest, soft food and careful hygiene.",
+      "Temporary teeth are not for heavy chewing.",
+      "Final crowns follow clinical confirmation of stability.",
+    ],
+    relatedService: { label: "Explore dental implant treatment in Vizag", href: "/dental-implants-vizag" },
+    faqs: [
+      {
+        question: "How long until I get the final implant crown?",
+        answer:
+          "Many single implants receive a final crown after a healing period of roughly two to four months, but grafting, immediate protocols or medical factors can shorten or lengthen that window.",
+      },
+      {
+        question: "Can I exercise after implant surgery?",
+        answer:
+          "Light walking is usually fine early on. Avoid strenuous exercise and heavy lifting for the period your surgeon advises, because raised blood pressure can increase bleeding and swelling.",
+      },
+    ],
+  },
+  {
+    slug: "mouth-ulcers-when-to-see-dentist",
+    title: "Mouth ulcers: common causes and when to see a dentist",
+    seoTitle: "Mouth Ulcers: Causes and When to See a Dentist",
+    metaDescription:
+      "Most mouth ulcers heal in 1–2 weeks. Learn triggers, soothing care and the warning signs that need a dental or medical review in Vizag.",
+    keywords: ["mouth ulcer treatment", "canker sore dentist Vizag", "mouth sore not healing"],
+    excerpt:
+      "Short-lived ulcers are common. Ulcers that last longer, keep returning or look unusual should not be ignored.",
+    date: "2026-11-15",
+    readingTime: "5 min read",
+    category: "General Dentistry",
+    cover: { src: "/images/blog/generated/mouth-ulcers-care.jpg", alt: "Dentist examining the inside of a patient's mouth for ulcer assessment" },
+    author: doctor,
+    authorRole: credentials,
+    intro:
+      "Aphthous ulcers—small, painful sores inside the cheeks, lips or under the tongue—affect many people. Trauma from a sharp tooth, stress, certain foods and nutritional factors can play a role. Knowing what you can soothe at home and what needs examination keeps minor problems from being missed when they are not minor.",
+    sections: [
+      {
+        heading: "Typical ulcers versus warning signs",
+        paragraphs: [
+          "A classic minor ulcer is round or oval with a yellow-grey centre and red border, and it usually settles within one to two weeks. Multiple crops can appear in people prone to recurrent aphthous stomatitis.",
+          "Seek prompt advice for an ulcer lasting more than two weeks, unexplained bleeding, a hard lump, numbness, an ulcer on the side of the tongue with no clear cause, or sores accompanied by fever and widespread illness.",
+        ],
+      },
+      {
+        heading: "Comfort measures that help",
+        paragraphs: [
+          "Avoid spicy, acidic and very crunchy foods while the area heals. A soft toothbrush reduces trauma. Saltwater rinses and pharmacist or dentist-recommended topical gels can ease pain; do not apply household chemicals or aspirin directly to the sore.",
+          "If a sharp tooth edge, broken filling or ill-fitting denture keeps injuring the same spot, dental repair often stops the cycle more effectively than gels alone.",
+        ],
+      },
+      {
+        heading: "Why a dental check matters",
+        paragraphs: [
+          "Dentists examine soft tissues as part of routine care and can distinguish traumatic ulcers from infections, lichen planus-type conditions or lesions that need medical referral. Early review of a non-healing sore is a safety habit, not overreaction.",
+          "Krest Dental in Visakhapatnam assesses persistent mouth sores carefully and explains next steps clearly when specialist input is appropriate.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Most simple ulcers heal within one to two weeks.",
+      "Non-healing, hard or unexplained sores need examination.",
+      "Sharp teeth or broken fillings can keep ulcers returning.",
+      "Avoid harsh home remedies on open sores.",
+    ],
+    relatedService: { label: "Contact Krest Dental in MVP Colony", href: "/contact" },
+    faqs: [
+      {
+        question: "Are mouth ulcers contagious?",
+        answer:
+          "Common aphthous ulcers are not contagious. Cold sores caused by herpes virus are different and can spread; a clinician can help tell them apart.",
+      },
+      {
+        question: "Can stress cause mouth ulcers?",
+        answer:
+          "Stress is a recognised trigger for some people prone to recurrent ulcers, along with minor injury and sometimes nutritional factors. Persistent patterns deserve a dental review.",
+      },
+    ],
+  },
+  {
+    slug: "fluoride-treatment-varnish-guide",
+    title: "Professional fluoride varnish: who needs it and why",
+    seoTitle: "Fluoride Varnish Treatment: Who Needs It?",
+    metaDescription:
+      "Fluoride varnish strengthens enamel and helps stop early decay. See who benefits most and how in-clinic fluoride fits everyday toothpaste use.",
+    keywords: ["fluoride varnish Vizag", "professional fluoride treatment", "strengthen enamel dentist"],
+    excerpt:
+      "Chairside fluoride is a quick preventive step for higher cavity risk—children and many adults included.",
+    date: "2026-11-19",
+    readingTime: "5 min read",
+    category: "Preventive Care",
+    cover: { src: "/images/blog/generated/fluoride-varnish-treatment.jpg", alt: "Dental professional applying fluoride varnish to protect enamel" },
+    author: doctor,
+    authorRole: credentials,
+    intro:
+      "Fluoride helps enamel resist acid attacks and can remineralise early white-spot lesions. Daily toothpaste supplies a baseline; professional varnish delivers a higher concentration in a thin coating that stays on teeth longer after a clean or check-up.",
+    sections: [
+      {
+        heading: "Patients who often benefit",
+        paragraphs: [
+          "Children with new molars, adults with dry mouth, orthodontic braces, exposed roots, frequent sugar exposure or a recent history of cavities are common candidates. Gum recession that exposes root dentine also raises sensitivity and decay risk where varnish can help.",
+          "Not every low-risk adult needs varnish at every visit. Your dentist matches frequency to risk rather than applying the same schedule to every mouth.",
+        ],
+      },
+      {
+        heading: "What happens during application",
+        paragraphs: [
+          "After teeth are dried, a small amount of varnish is painted onto enamel and root surfaces. It sets quickly with saliva contact. You may be asked to avoid hard foods or brushing for a short period so the film can work.",
+          "A temporary dull or sticky feel and mild taste change are normal. Varnish is not a whitening treatment and does not replace fillings for cavities that already need restoration.",
+        ],
+      },
+      {
+        heading: "Home fluoride still matters",
+        paragraphs: [
+          "Continue twice-daily fluoride toothpaste, spit after brushing and follow any prescription toothpaste instructions carefully. Combined home and professional fluoride is more protective than either alone for higher-risk patients.",
+          "Ask at Krest Dental whether varnish, high-fluoride paste or both fit your cavity pattern and medical history.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Varnish adds concentrated fluoride after professional cleaning or exams.",
+      "Higher cavity risk groups benefit most from regular applications.",
+      "It supports early remineralisation but does not replace fillings.",
+      "Daily fluoride toothpaste remains the foundation.",
+    ],
+    relatedService: { label: "See preventive and general dentistry services", href: "/our-services#general" },
+    faqs: [
+      {
+        question: "Is fluoride varnish safe for children?",
+        answer:
+          "When applied by a dental professional in recommended amounts, fluoride varnish is a widely used preventive treatment for children at risk of decay.",
+      },
+      {
+        question: "How often should fluoride varnish be applied?",
+        answer:
+          "Many higher-risk patients receive it every three to six months. Your dentist sets the interval based on new decay, diet, saliva and home care.",
+      },
+    ],
+  },
+  {
+    slug: "loose-dentures-solutions-vizag",
+    title: "Loose dentures: why they slip and what you can do",
+    seoTitle: "Loose Dentures: Causes and Solutions in Vizag",
+    metaDescription:
+      "Dentures loosen as gums and bone change. Learn adjustment, reline, replacement and implant-stabilised options available in Visakhapatnam.",
+    keywords: ["loose dentures Vizag", "denture reline Visakhapatnam", "implant supported denture"],
+    excerpt:
+      "Adhesive is a short-term aid. Lasting comfort usually needs a clinical fix—reline, remake or implant retention.",
+    date: "2026-11-22",
+    readingTime: "6 min read",
+    category: "Restorative Dentistry",
+    cover: { src: "/images/blog/generated/loose-dentures-solutions.jpg", alt: "Dentist adjusting a full denture for better fit on a patient model" },
+    author: doctor,
+    authorRole: credentials,
+    intro:
+      "Gums and the bone beneath them continue to change after teeth are lost. A denture that once felt secure can rock, click or sore the ridges. Understanding whether the issue is fit, bite, saliva or broken components guides the right repair.",
+    sections: [
+      {
+        heading: "Why dentures start to move",
+        paragraphs: [
+          "Ridge shrinkage, weight change, worn teeth on the denture, a warped base and reduced saliva all affect suction and stability. Lower dentures typically feel looser than upper ones because the tongue and floor of the mouth compete for space.",
+          "Sore spots mean the base is loading unevenly. Ignoring them can create ulcers; repeated home grinding of the acrylic often makes the fit worse.",
+        ],
+      },
+      {
+        heading: "Clinical solutions that last longer than paste",
+        paragraphs: [
+          "A soft or hard reline refreshes the fitting surface when the denture teeth and overall design are still acceptable. When teeth are worn flat, the base is old or the bite has collapsed, a new denture is usually the clearer investment.",
+          "Implant-retained overdentures use two or more implants as anchors so the denture clicks into place with far more security, especially in the lower jaw. This option needs enough bone and a maintenance plan for the attachments.",
+        ],
+      },
+      {
+        heading: "Daily habits that help",
+        paragraphs: [
+          "Leave dentures out at night when advised, clean the prosthesis and the gums separately, and store acrylic in water so it does not dry and warp. See a dentist for adjustments rather than relying on thicker and thicker adhesive layers.",
+          "Krest Dental reviews loose dentures in Visakhapatnam and explains whether adjustment, reline, remake or implant support is the most responsible next step.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Bone and gum changes make even well-made dentures loosen over time.",
+      "Relines and remakes address fit more reliably than adhesive alone.",
+      "Implant overdentures greatly improve lower denture security for suitable patients.",
+      "Night-time rest and daily cleaning protect both gums and acrylic.",
+    ],
+    relatedService: { label: "View restorative dentistry services", href: "/our-services#restorative" },
+    faqs: [
+      {
+        question: "How often should dentures be relined or replaced?",
+        answer:
+          "Many dentures need review annually and may require relines as ridges change. Full replacement is considered when teeth are worn, the base is unstable or aesthetics and bite can no longer be corrected with a reline.",
+      },
+      {
+        question: "Can implants help if I already wear a full denture?",
+        answer:
+          "Often yes. Existing dentures are sometimes modified to attach to implants, or a new implant-supported denture is made after planning with 3D imaging.",
+      },
+    ],
+  },
+  {
+    slug: "cracked-tooth-symptoms-treatment",
+    title: "Cracked tooth syndrome: symptoms, causes and treatment",
+    seoTitle: "Cracked Tooth: Symptoms and Treatment Guide",
+    metaDescription:
+      "Sharp pain on biting or releasing can signal a cracked tooth. Learn causes, why cracks are hard to see and treatment options from bonding to crowns.",
+    keywords: ["cracked tooth syndrome", "tooth crack pain on biting", "cracked tooth treatment Vizag"],
+    excerpt:
+      "Cracks can hide on X-rays. Pain that shoots on biting certain foods is a classic clue that needs early assessment.",
+    date: "2026-11-26",
+    readingTime: "6 min read",
+    category: "Restorative Dentistry",
+    cover: { src: "/images/blog/generated/cracked-tooth-treatment.jpg", alt: "Dentist reviewing a cracked tooth diagnosis with bite assessment tools" },
+    author: doctor,
+    authorRole: credentials,
+    intro:
+      "A cracked tooth may look almost normal yet hurt sharply when you bite or release pressure on bread, seeds or tough foods. Early diagnosis improves the chance of saving the tooth with a conservative restoration before the crack deepens toward the nerve or root.",
+    sections: [
+      {
+        heading: "Clues that suggest a crack",
+        paragraphs: [
+          "Erratic biting pain, sensitivity to cold, discomfort that is hard to localise and a history of grinding or chewing ice or hard objects raise suspicion. Large old fillings can leave thin walls that flex and crack under load.",
+          "Standard X-rays often miss fine cracks. Dentists use bite tests, magnification, staining and sometimes 3D imaging alongside the story you describe.",
+        ],
+      },
+      {
+        heading: "Treatment depends on crack depth",
+        paragraphs: [
+          "A shallow crack may be managed with bonding or an onlay that holds cusps together. Deeper structural cracks often need a full crown to brace the tooth. If the crack reaches the pulp, root canal treatment may be required before crowning.",
+          "A crack that extends below the gum through the root may leave extraction and implant or bridge replacement as the predictable options. Waiting usually narrows choices rather than widening them.",
+        ],
+      },
+      {
+        heading: "Reducing the risk of new cracks",
+        paragraphs: [
+          "A night guard for grinders, avoiding chewing hard non-foods and replacing failing large fillings before walls fracture all help. After a crown is placed on a cracked tooth, keeping the bite balanced protects the repair.",
+          "If biting pain is new, arrange an exam at Krest Dental promptly—early intervention is the main advantage cracks rarely advertise on the surface.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Pain on biting or release is a classic cracked-tooth clue.",
+      "Cracks are often invisible on routine X-rays alone.",
+      "Bonding, onlays or crowns may brace the tooth depending on depth.",
+      "Delay allows cracks to reach the nerve or root.",
+    ],
+    relatedService: { label: "Explore restorative dentistry at Krest", href: "/our-services#restorative" },
+    faqs: [
+      {
+        question: "Can a cracked tooth heal by itself?",
+        answer:
+          "No. Enamel and dentine do not knit back like bone. Treatment aims to stop the crack propagating and to restore a seal and strength.",
+      },
+      {
+        question: "Is every cracked tooth a dental emergency?",
+        answer:
+          "Uncontrolled pain, swelling or a tooth that has split visibly needs urgent care. Intermittent biting pain still deserves a prompt appointment before the crack worsens.",
+      },
+    ],
+  },
+  {
+    slug: "digital-dentistry-cbct-scanners-vizag",
+    title: "Digital dentistry in Vizag: CBCT, scanners and clearer planning",
+    seoTitle: "Digital Dentistry in Vizag: CBCT and Scanners",
+    metaDescription:
+      "See how digital X-rays, intraoral scanners and CBCT 3D imaging help diagnose and plan implants, Invisalign and restorative care in Vizag.",
+    keywords: ["digital dentistry Vizag", "CBCT scan dentist Visakhapatnam", "intraoral scanner dental"],
+    excerpt:
+      "Digital tools do not replace clinical judgment—they make anatomy and treatment options easier to see and explain.",
+    date: "2026-11-29",
+    readingTime: "6 min read",
+    category: "Patient Guide",
+    cover: { src: "/images/blog/generated/digital-dentistry-cbct.jpg", alt: "Dentist reviewing a 3D CBCT dental scan with a patient in Vizag" },
+    author: doctor,
+    authorRole: credentials,
+    intro:
+      "Modern clinics increasingly use digital radiographs, intraoral scanners and cone-beam CT (CBCT) to understand teeth, bone and bite in detail. For patients, that can mean fewer messy impressions, clearer explanations on screen and plans grounded in measurable anatomy.",
+    sections: [
+      {
+        heading: "What each tool is for",
+        paragraphs: [
+          "Digital bitewings and periapicals show cavities, bone levels and root issues with low dose when indicated. Intraoral scanners capture 3D surfaces for aligners, crowns and bite records without traditional putty for many cases.",
+          "CBCT adds three-dimensional bone and nerve information for implant placement, complex extractions, jaw pathology and some orthodontic questions. It is not required for every check-up; it is chosen when 2D images cannot answer the clinical question.",
+        ],
+      },
+      {
+        heading: "How digital planning helps you decide",
+        paragraphs: [
+          "Seeing your own scan beside a proposed implant position or aligner setup makes benefits and limits easier to discuss. Laboratory-fabricated crowns and surgical guides can be designed from the same accurate dataset when the case calls for it.",
+          "Technology still needs a careful exam, medical history and honest talk about maintenance. A beautiful digital preview does not remove the need for healthy gums and realistic expectations.",
+        ],
+      },
+      {
+        heading: "Safety and common questions",
+        paragraphs: [
+          "Imaging is prescribed when it changes diagnosis or treatment. Shielding and modern sensors keep doses as low as reasonably achievable. Ask why a CBCT is suggested and what decision it will influence.",
+          "Krest Dental uses digital diagnostics in Visakhapatnam to support implant, Invisalign and restorative planning while keeping radiation and investigation proportionate to need.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Scanners and CBCT improve planning for complex care when indicated.",
+      "Not every visit needs 3D imaging.",
+      "Digital visuals help patients understand options more clearly.",
+      "Clinical judgment and gum health still lead the treatment plan.",
+    ],
+    relatedService: { label: "Meet Dr. Suneeta and the Krest Dental team", href: "/drsuneeta" },
+    faqs: [
+      {
+        question: "Is a CBCT the same as a medical CT scan?",
+        answer:
+          "CBCT is a focused cone-beam scan used in dentistry. It typically involves a lower dose than hospital medical CT for comparable dental questions, but it is still used selectively.",
+      },
+      {
+        question: "Do digital scanners replace all moulds?",
+        answer:
+          "For many crowns, aligners and night guards, yes. Some complex soft-tissue or deeply subgingival situations may still need conventional impressions.",
+      },
+    ],
+  },
+  {
+    slug: "holiday-sweets-tooth-decay-prevention",
+    title: "Festival sweets and tooth decay: how to enjoy treats more safely",
+    seoTitle: "Festival Sweets and Tooth Decay Prevention Tips",
+    metaDescription:
+      "Sweets during festivals do not have to mean new cavities. Use timing, water, fluoride and smart snacking to protect enamel through the season.",
+    keywords: ["festival sweets tooth decay", "prevent cavities after sweets", "dental tips Visakhapatnam"],
+    excerpt:
+      "How often sugar sits on teeth matters more than one celebratory dessert. Small habits keep enamel safer through the holidays.",
+    date: "2026-12-03",
+    readingTime: "5 min read",
+    category: "Preventive Care",
+    cover: { src: "/images/blog/generated/holiday-sweets-dental-care.jpg", alt: "Family celebrating with sweets while keeping dental care habits in mind" },
+    author: doctor,
+    authorRole: credentials,
+    intro:
+      "Weddings, festivals and year-end gatherings bring laddoos, chocolates and sweet drinks into daily life. Enamel faces repeated acid attacks when sugar is sipped or nibbled all day. You do not need a joyless celebration—you need a strategy that limits how long teeth stay under acid siege.",
+    sections: [
+      {
+        heading: "Frequency beats total quantity",
+        paragraphs: [
+          "One sweet with a meal is gentler on teeth than the same sweet stretched across the afternoon. Each exposure restarts acid production. Clustering desserts with meals and choosing water between times reduces the number of attacks.",
+          "Sticky sweets cling longer than chocolate that clears more quickly. Rinse with water after sticky treats when brushing is not practical.",
+        ],
+      },
+      {
+        heading: "Protective habits that still feel festive",
+        paragraphs: [
+          "Keep morning and night fluoride brushing non-negotiable. Chewing sugar-free xylitol gum after meals can help saliva when appropriate for your age and health. Avoid brushing immediately after acidic sweets or citrus drinks; wait about 30 minutes so softened enamel is not scrubbed away.",
+          "Children need particular watchfulness with shared sweet boxes and bedtime treats. A sweet after dinner followed by water and night brushing is safer than sweets in bed.",
+        ],
+      },
+      {
+        heading: "When to book a dental visit",
+        paragraphs: [
+          "If holidays leave you with sensitivity, bleeding gums or a rough spot catching floss, arrange a check rather than waiting for pain. A new-year clean and exam resets prevention after a busy social season.",
+          "Krest Dental in MVP Colony helps families balance celebration with practical enamel protection—no lectures required, just clear habits and timely care.",
+        ],
+      },
+    ],
+    takeaways: [
+      "How often you eat sugar matters more than a single dessert.",
+      "Pair sweets with meals and drink water between times.",
+      "Never skip night-time fluoride brushing during festivals.",
+      "Sensitivity or rough spots after the season deserve a check-up.",
+    ],
+    relatedService: { label: "Book a post-festival dental check-up", href: "/contact" },
+    faqs: [
+      {
+        question: "Does dark chocolate cause less decay than mithai?",
+        answer:
+          "Sticky, sugary mithai often cling longer to grooves and contacts. Any sugar can feed acid-producing bacteria; timing, rinsing and brushing habits influence risk more than the dessert label alone.",
+      },
+      {
+        question: "Is it okay to brush right after sweets?",
+        answer:
+          "If the treat was highly acidic, wait about 30 minutes and rinse with water first. For many non-acid sweets, brushing with fluoride toothpaste as part of your usual routine is appropriate.",
+      },
+    ],
+  },
 ];
