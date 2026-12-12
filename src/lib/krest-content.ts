@@ -29,8 +29,8 @@ export const NAV_ITEMS: NavItem[] = [
     label: "Our Services",
     href: "/our-services",
     children: [
-      { label: "Invisalign", href: "/invisilign" },
-      { label: "Implants", href: "/implants" },
+      { label: "Invisalign", href: "/invisalign-treatment-vizag" },
+      { label: "Implants", href: "/dental-implants-vizag" },
     ],
   },
   { label: "Blogs", href: "/blogs" },
@@ -102,7 +102,7 @@ export const SERVICES: Service[] = [
     description:
       "At Krest, we restore missing teeth with precision-crafted dental implants that blend natural aesthetics and function. Our implant solutions are planned for durability and everyday comfort, so you can chew and smile with renewed confidence. Guided by careful diagnosis, modern techniques, and a focus on long-term oral health, we replace missing teeth with restorations designed to look and feel natural.",
     image: "/images/services/implants.png",
-    link: "/implants",
+    link: "/dental-implants-vizag",
     badgeBg: "bg-pink/40",
   },
   {
@@ -111,7 +111,7 @@ export const SERVICES: Service[] = [
     description:
       `${DR_SUNEETA_NAME_WITH_CREDENTIAL} provides Invisalign care — a precise, comfortable, and virtually invisible alternative to metal braces. Clear aligners straighten teeth with removable trays that fit into your daily routine. Our customized Invisalign plans focus on gradual alignment with minimal disruption to work and lifestyle. At Krest, clear aligner treatment is planned around your bite, goals, and oral health.`,
     image: "/images/services/invisalign.png",
-    link: "/invisalign",
+    link: "/invisalign-treatment-vizag",
     badgeBg: "bg-pink/40",
   },
   {

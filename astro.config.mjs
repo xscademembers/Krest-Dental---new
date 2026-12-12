@@ -35,6 +35,17 @@ export default defineConfig({
   security: {
     checkOrigin: false,
   },
+  /** Canonical service landings are the Vizag SEO pages; keep short URLs as permanent redirects. */
+  redirects: {
+    "/implants": {
+      status: 301,
+      destination: "/dental-implants-vizag",
+    },
+    "/invisilign": {
+      status: 301,
+      destination: "/invisalign-treatment-vizag",
+    },
+  },
   integrations: [react()],
   vite: {
     plugins: [tailwindcss()],

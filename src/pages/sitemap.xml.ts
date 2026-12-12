@@ -9,8 +9,6 @@ const staticPages = [
   "/about-us",
   "/drsuneeta",
   "/our-services",
-  "/implants",
-  "/invisilign",
   "/dental-implants-vizag",
   "/invisalign-treatment-vizag",
   "/blogs",
