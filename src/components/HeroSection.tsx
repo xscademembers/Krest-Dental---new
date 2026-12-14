@@ -78,7 +78,7 @@ export function HeroSection() {
         <div className="relative z-10 hidden lg:block">
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
             <div>
-              <h1 className="text-krest-hero-name italic">{HERO.name}</h1>
+              <p className="text-krest-hero-name italic">{HERO.name}</p>
               <div className="mt-4 flex items-center gap-9">
                 <span
                   aria-hidden="true"

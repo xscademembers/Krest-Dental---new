@@ -12,7 +12,7 @@ const SITE = "https://www.krest.dental";
  * Phase 1 — Invisalign Google Ads landing page content.
  *
  * Route: /invisalign-treatment-vizag
- * Conversion-first landing; /invisilign 301-redirects here.
+ * Conversion-first landing; /invisilign and /invisalign 301-redirect here.
  */
 export const INVISALIGN_LANDING: LandingContent = {
   slug: "invisalign-treatment-vizag",

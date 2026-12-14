@@ -12,6 +12,8 @@ interface Props {
   ogType?: OgType;
   keywords?: string[];
   ogImage?: string;
+  /** Optional JSON-LD object(s) rendered in <head> for crawlers */
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
 const SITE = "https://www.krest.dental";
@@ -23,7 +25,14 @@ const {
   ogType = "website",
   keywords = [],
   ogImage = "/seo/og-image.png",
+  jsonLd,
 } = Astro.props;
+
+const jsonLdBlocks = jsonLd
+  ? Array.isArray(jsonLd)
+    ? jsonLd
+    : [jsonLd]
+  : [];
 
 const image = ogImage.startsWith("http")
   ? ogImage
@@ -62,6 +71,9 @@ const image = ogImage.startsWith("http")
       rel="stylesheet"
     />
     <ConversionScripts />
+    {jsonLdBlocks.map((block) => (
+      <script is:inline type="application/ld+json" set:html={JSON.stringify(block)} />
+    ))}
   </head>
   <body class="min-h-full bg-cream text-ink font-display flex flex-col">
     <LenisProvider client:load>

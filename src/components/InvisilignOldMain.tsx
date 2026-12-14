@@ -3,7 +3,7 @@ import { JourneyUnderline, StepEllipseIcon } from "@/components/InvisilignDecora
 import { TextWithDrSuneetaHighlight } from "@/components/TextWithDrSuneetaHighlight";
 import { DR_SUNEETA_NAME_WITH_CREDENTIAL } from "@/lib/krest-content";
 
-const pageUrl = "https://www.krest.dental/invisilign";
+const pageUrl = "https://www.krest.dental/invisalign-treatment-vizag";
 
 const orthoCards = [
   {

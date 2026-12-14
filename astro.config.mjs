@@ -41,7 +41,13 @@ export default defineConfig({
       status: 301,
       destination: "/dental-implants-vizag",
     },
+    /** Legacy Wix misspelling */
     "/invisilign": {
+      status: 301,
+      destination: "/invisalign-treatment-vizag",
+    },
+    /** Correct short spelling */
+    "/invisalign": {
       status: 301,
       destination: "/invisalign-treatment-vizag",
     },
